@@ -10,20 +10,21 @@
         locale.set(newLocale)
     }
 
-    const cv: string = $locale === 'fr' ? cvFR : cvEN
+    const lang: string = $derived($locale || 'fr')
+    const cv: string = $derived(lang === 'fr' ? cvFR : cvEN)
 </script>
 
 <header class="card preset-filled-primary-900-100 p-8 mb-4">
     <div class="flex justify-end mb-4 gap-2">
         <button
-            class="btn btn-sm {$locale === 'fr' ? 'preset-filled-primary-600-400' : ''}"
+            class="btn btn-sm {lang === 'fr' ? 'preset-filled-primary-600-400' : ''}"
             onclick={() => changeLocale('fr')}
         >
             FR
         </button>
         /
         <button
-            class="btn btn-sm {$locale === 'en' ? 'preset-filled-primary-600-400' : ''}"
+            class="btn btn-sm {lang === 'en' ? 'preset-filled-primary-600-400' : ''}"
             onclick={() => changeLocale('en')}
         >
             EN
