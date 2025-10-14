@@ -1,0 +1,24 @@
+{
+    "languages": [
+        {
+            "name": "Français",
+            "level": "Langue maternelle",
+            "value": 100
+        },
+        {
+            "name": "English",
+            "level": "B2",
+            "value": 70
+        },
+        {
+            "name": "Deutsch",
+            "level": "A1",
+            "value": 20
+        },
+        {
+            "name": "日本語",
+            "level": "A1",
+            "value": 10
+        }
+    ]
+}

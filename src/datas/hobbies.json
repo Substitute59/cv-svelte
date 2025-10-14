@@ -1,0 +1,46 @@
+{
+    "hobbies": [
+        {
+            "icon": "Book",
+            "name": {
+                "en": "Reading\n(Fantasy, SF, Horror, Thriller, Manga, ...)",
+                "fr": "Lecture\n(Fantasy, SF, Horreur, Thriller, Manga, ...)"
+            }
+        },
+        {
+            "icon": "Bike",
+            "name": {
+                "en": "Sport\n(Football, Running, Cycling, Swimming, Bodybuilding)",
+                "fr": "Sport\n(Football, Course à pied, Vélo, Natation, Musculation)"
+            }
+        },
+        {
+            "icon": "Tv",
+            "name": {
+                "en": "TV Series / Animes",
+                "fr": "Séries TV / Animes"
+            }
+        },
+        {
+            "icon": "Headphones",
+            "name": {
+                "en": "Music\n(Rock, Metal)",
+                "fr": "Musique\n(Rock, Metal)"
+            }
+        },
+        {
+            "icon": "Image",
+            "name": {
+                "en": "Graphic design\n(Photoshop, Daz 3D)",
+                "fr": "Graphisme\n(Photoshop, Daz 3D)"
+            }
+        },
+        {
+            "icon": "Puzzle",
+            "name": {
+                "en": "Puzzles",
+                "fr": "Puzzles"
+            }
+        }
+    ]
+}
